@@ -1,10 +1,8 @@
 name: Refresh Canary Changelog
 
+# Automatic triggers paused at the owner's request on 2026-10-17.
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "15 6 * * *"
-
 permissions:
   contents: write
 
